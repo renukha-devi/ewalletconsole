@@ -1,0 +1,10 @@
+8001,1001,Amount Credited,User ID: 1001 | Wallet ID: 5001 | Rs.100000.0 credited,2026-02-17,15:03:16
+8002,1001,Amount Debited,User ID: 1001 | Wallet ID: 5001 | Rs.20000.0 debited,2026-02-17,15:03:42
+8003,1002,Amount Credited,User ID: 1002 | Wallet ID: 5002 | Rs.20000.0 credited,2026-02-17,15:03:42
+8004,1002,Money Received,From User ID: 1001 | Rs.20000.0 credited to your wallet,2026-02-17,15:03:42
+8005,1001,Amount Debited,User ID: 1001 | Wallet ID: 5001 | Rs.379.0 debited,2026-02-17,15:05:15
+8006,1001,Payment Successful,Mobile payment of Rs.379.0 completed,2026-02-17,15:05:15
+8001,1001,Amount Credited,User ID: 1001 | Wallet ID: 5001 | Rs.50000.0 credited,2026-02-22,22:57:24
+8002,1001,Amount Debited,User ID: 1001 | Wallet ID: 5001 | Rs.8000.0 debited,2026-02-22,22:57:46
+8003,1002,Amount Credited,User ID: 1002 | Wallet ID: 5002 | Rs.8000.0 credited,2026-02-22,22:57:46
+8004,1002,Money Received,From User ID: 1001 | Rs.8000.0 credited to your wallet,2026-02-22,22:57:46
